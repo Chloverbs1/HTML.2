@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography | Best Day Ever!</title>
+    <style>
+        :root {
+            --sb-yellow: #f9d71c;
+            --sb-blue: #0080ff;
+            --sb-pink: #ff91af;
+            --sb-green: #a7db26;
+            --sky-blue: #78d2ff;
+            --wood-brown: #8b4513;
+        }
+
+        body {
+            background-color: var(--sky-blue);
+            /* Iconic Flower Clouds */
+            background-image: radial-gradient(var(--sb-pink) 20%, transparent 20%),
+                              radial-gradient(var(--sb-pink) 20%, transparent 20%);
+            background-position: 0 0, 50px 50px;
+            background-size: 100px 100px;
+            background-attachment: fixed;
+            color: #333;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigation */
+        header nav {
+            background: var(--sb-yellow);
+            padding: 20px;
+            border-bottom: 5px solid var(--sb-blue);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: var(--sb-blue);
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            padding: 5px 15px;
+        }
+
+        header nav a:hover {
+            background: white;
+            border-radius: 20px;
+            border: 2px solid var(--sb-blue);
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 50px;
+            border: 8px solid var(--sb-yellow);
+            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        }
+
+        .bubble-text {
+            background: white;
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 3px dashed var(--sb-green);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* The Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* The Floating Photo Frames */
+        .photo-frame {
+            background: #fff;
+            padding: 15px;
+            border: 10px solid var(--wood-brown);
+            border-radius: 5px;
+            box-shadow: 8px 8px 0px var(--sb-green);
+            transition: 0.3s ease;
+            /* Floating animation */
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05) rotate(2deg) !important;
+            box-shadow: 8px 8px 0px var(--sb-pink);
+            z-index: 10;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 2px solid #eee;
+        }
+
+        .photo-frame p {
+            font-weight: bold;
+            color: var(--sb-blue);
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            padding: 40px;
+            color: white;
+            text-shadow: 2px 2px #000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="photography.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Best Day Ever! 📸</h1>
+        <div class="bubble-text"> Cheese! All taken on Sony A6100 </div>
+
+        <main class="gallery">
+            <div class="photo-frame">
+            <img src="party.JPG" alt="party" title="party" width="1080" height="1616" />
+             
+                <p>Party people</p>
+            </div>
+            <div class="photo-frame" style="animation-delay: 1s;">
+           <img src="ASB.JPG" alt="ASB" title="ASB" width="1616" height="1080" /> 
+           
+           <p>Planktons</p>
+            </div>
+            <div class="photo-frame" style="animation-delay: 2s;"> 
+            <img src="seniors.jpg" alt="seniors" title="seniors" width="1141" height="954" />
+                               <p>Home Sweet Home</p>
+            </div>
+
+            <div class="photo-frame" style="animation-delay: 0.5s;">
+                <img src="heh.jpg" alt="heh" title="heh" width="1320" height="2346" />                  <p>Living like Larry </p>
+            </div>
+            <div class="photo-frame" style="animation-delay: 1.5s;">
+            <img src="disney.jpg" alt="disney" title="disney" width="5089" height="3643" />                 <p>The Krusty Krab</p>
+            </div>
+            <div class="photo-frame" style="animation-delay: 2.5s;">
+            <img src="festival.JPG"  
+                <p>Downtown View</p>
+            </div>
+            
+            <div class="photo-frame" style="animation-delay: 2.5s;">
+            <img src="../seniorr.jpg" 
+                <p>senior View</p>
+            </div>
+ 
+ <div class="photo-frame" style="animation-delay: 2.5s;">
+           <img src="pumpkinn.JPG"           <p>Pumpkin</p>
+            </div>
+
+<div class="photo-frame" style="animation-delay: 2.5s;">
+   <img src="dis.jpg"  <p> Pixar </p>      
+            </div>
+
+
+        </main>
+    </div>
+
+    <footer>
+        Made with 🫧 in Bikini Bottom
+    </footer>
+
+</body>
+</html>

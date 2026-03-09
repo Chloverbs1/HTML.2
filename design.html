@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold and Brash | My Designs</title>
+    <style>
+        :root {
+            --sb-yellow: #f9d71c;
+            --sb-blue: #0080ff;
+            --sb-pink: #ff91af;
+            --sb-green: #a7db26;
+            --sky-blue: #78d2ff;
+            --wood-brown: #5d2e0a; 
+        }
+
+        body {
+            background-color: var(--sky-blue);
+            background-image: radial-gradient(var(--sb-pink) 20%, transparent 20%),
+                              radial-gradient(var(--sb-pink) 20%, transparent 20%);
+            background-position: 0 0, 50px 50px;
+            background-size: 100px 100px;
+            background-attachment: fixed;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- Updated Navigation --- */
+        header nav {
+            background: var(--sb-yellow);
+            padding: 20px;
+            border-bottom: 6px solid var(--sb-blue);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: var(--sb-blue);
+            font-weight: 900;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            transition: 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border-radius: 50px;
+        }
+
+        header nav a:hover, .nav-active {
+            background: white;
+            color: var(--sb-blue);
+            transform: scale(1.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            background: rgba(255, 255, 255, 0.96);
+            padding: 40px;
+            border-radius: 30px;
+            border: 10px double var(--sb-yellow);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: var(--sb-blue);
+            text-shadow: 3px 3px 0px var(--sb-yellow);
+            margin-bottom: 10px;
+        }
+
+        .bubble-text {
+            background: var(--sb-green);
+            color: white;
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-bottom: 50px;
+            box-shadow: 4px 4px 0px var(--sb-blue);
+        }
+
+        /* --- THE GALLERY GRID --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            padding: 20px;
+        }
+
+        .art-frame {
+            background: #fff;
+            padding: 15px 15px 45px 15px;
+            border: 14px solid var(--wood-brown);
+            box-shadow: 15px 15px 30px rgba(0,0,0,0.3);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        /* Aesthetic tilt for gallery feel */
+        .art-frame:nth-child(odd) { transform: rotate(-2deg); }
+        .art-frame:nth-child(even) { transform: rotate(1.5deg); }
+
+        .art-frame:hover {
+            transform: scale(1.05) rotate(0deg) !important;
+            z-index: 10;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.4);
+            border-color: var(--sb-blue);
+        }
+
+        .art-frame img {
+            width: 100%;
+            aspect-ratio: 1 / 1; 
+            object-fit: cover;
+            border: 1px solid #eee;
+            display: block;
+        }
+
+        .art-frame p {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #444;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="photography.html">Photography</a>
+            <a href="design.html" class="nav-active">Design</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Bold and Brash 🎨</h1>
+        <div class="bubble-text">"More like... belongs in the gallery!"</div>
+        
+        <main class="gallery">
+            
+            <div class="art-frame">
+                <img src="tyler.jnp.png" alt="Design 1" />
+                <p>Nautical Logo No. 1</p>
+            </div>
+            
+            <div class="art-frame">
+                <img src="ww.jpg" alt="Design 2" />
+                <p>Nautical Logo No. 2</p>
+            </div>
+
+            <div class="art-frame">
+                <img src="chlo.jpg" alt="Design 3" />
+                <p>Nautical Logo No. 3</p>
+            </div>
+           
+            <div class="art-frame">
+                <img src="riri.jpg" alt="Design 4" />
+                <p>Nautical Logo No. 4</p>
+            </div>
+            
+            <div class="art-frame">
+                <img src="bojack.jpg" alt="Design 5" />
+                <p>Nautical Logo No. 5</p>
+            </div>
+            
+            <div class="art-frame">
+                <img src="flower.jpg" alt="Design 6" />
+                <p>Nautical Logo No. 6</p>
+            </div>
+
+            <div class="art-frame">
+                <img src="dragon.jpg" alt="Design 7" />
+                <p>Nautical Logo No. 7</p>
+            </div>
+
+            <div class="art-frame">
+               <img src="meow.jpg" alt="meow" />
+               <p>Nautical Logo No. 8</p>
+            </div>
+             
+             <div class="art-frame">
+              <img src="cato.jpg" alt="cato" />
+              <p>Nautical Logo No. 9</p>
+            </div>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>Created by the finest artist in Bikini Bottom &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bikini Bottom Block Blast</title>
+    <style>
+        :root {
+            --sb-yellow: #f9d71c;
+            --sb-blue: #0080ff;
+            --sb-pink: #ff91af;
+            --ocean-blue: #0a9396;
+        }
+
+        body {
+            background: linear-gradient(var(--ocean-blue), #005f73);
+            font-family: 'Comic Sans MS', cursive;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: white;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        #game-container {
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 15px;
+            border-radius: 15px;
+            border: 5px solid var(--sb-yellow);
+        }
+
+        #grid {
+            display: grid;
+            grid-template-columns: repeat(10, 35px);
+            grid-template-rows: repeat(10, 35px);
+            gap: 4px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 5px;
+        }
+
+        .cell {
+            width: 35px;
+            height: 35px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+
+        .filled {
+            background: var(--sb-yellow);
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.3);
+            border: 1px solid #000;
+        }
+
+        #ui {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .score-board {
+            font-size: 2rem;
+            text-shadow: 2px 2px var(--sb-blue);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍍 Block Blast!</h1>
+    
+    <div id="game-container">
+        <div id="grid"></div>
+    </div>
+
+    <div id="ui">
+        <div class="score-board">Score: <span id="score">0</span></div>
+        <p>Click cells to place blocks! (Concept Demo)</p>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

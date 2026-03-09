@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Message in a Bottle</title>
+    <style>
+        :root {
+            --sb-yellow: #f9d71c;
+            --sb-blue: #0080ff;
+            --sb-pink: #ff91af;
+            --sb-green: #a7db26;
+            --sky-blue: #78d2ff;
+            --wood-brown: #8b4513;
+        }
+
+        body {
+            background-color: var(--sky-blue);
+            background-image: radial-gradient(var(--sb-pink) 20%, transparent 20%),
+                              radial-gradient(var(--sb-pink) 20%, transparent 20%);
+            background-position: 0 0, 50px 50px;
+            background-size: 100px 100px;
+            background-attachment: fixed;
+            color: #333;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigation Styling */
+        header nav {
+            background: var(--sb-yellow);
+            padding: 20px;
+            border-bottom: 5px solid var(--sb-blue);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: var(--sb-blue);
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            padding: 5px 15px;
+            border: 2px solid transparent;
+        }
+
+        header nav a:hover {
+            background: white;
+            border-radius: 20px;
+            border: 2px solid var(--sb-blue);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 50px;
+            border: 8px solid var(--sb-yellow);
+            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        }
+
+        .bubble-text {
+            background: white;
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 3px dashed var(--sb-green);
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* The Contact "Frame" */
+        .contact-frame {
+            background: #fff;
+            padding: 30px;
+            border: 10px solid var(--wood-brown);
+            border-radius: 5px;
+            box-shadow: 8px 8px 0px var(--sb-green);
+            margin: 20px auto;
+            max-width: 500px;
+            text-align: left;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            color: var(--sb-blue);
+        }
+
+        input, textarea {
+            padding: 10px;
+            border: 2px solid var(--sb-yellow);
+            border-radius: 10px;
+            font-family: inherit;
+        }
+
+        button {
+            background: var(--sb-blue);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-family: inherit;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: var(--sb-pink);
+            transform: scale(1.05);
+        }
+
+        footer {
+            padding: 40px;
+            color: white;
+            text-shadow: 2px 2px #000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="photography.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Drop a Line! ✉️</h1>
+        <div class="bubble-text">"Firmly grasp your keyboard!"</div>
+
+        <main>
+            <div class="contact-frame">
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Squidward Tentacles" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="artiste@bikini-bottom.com" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Your art is bold... and brash!" required></textarea>
+
+                    <button type="submit">Send to the Krusty Krab!</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        Made with 🫧 in Bikini Bottom
+    </footer>
+
+</body>
+</html>

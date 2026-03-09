@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Welcome to Bikini Bottom</title>
+    <style>
+        :root {
+            --sb-yellow: #f9d71c;
+            --sb-blue: #0080ff;
+            --sb-pink: #ff91af;
+            --sb-green: #a7db26;
+            --sky-blue: #78d2ff;
+            --wood-brown: #8b4513;
+        }
+
+        body {
+            background-color: var(--sky-blue);
+            /* This creates the flower clouds */
+            background-image: radial-gradient(var(--sb-pink) 20%, transparent 20%),
+                              radial-gradient(var(--sb-pink) 20%, transparent 20%);
+            background-position: 0 0, 50px 50px;
+            background-size: 100px 100px;
+            background-attachment: fixed;
+            color: #333;
+            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        /* Navigation Styling */
+        header nav {
+            background: var(--sb-yellow);
+            padding: 20px;
+            border-bottom: 5px solid var(--sb-blue);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: var(--sb-blue);
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            padding: 8px 15px;
+            border: 2px solid transparent;
+        }
+
+        header nav a:hover {
+            background: white;
+            border-radius: 20px;
+            border: 2px solid var(--sb-blue);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 50px;
+            border: 8px solid var(--sb-yellow);
+            box-shadow: 0 0 30px rgba(0,0,0,0.2);
+        }
+
+        .bubble-text {
+            background: white;
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 3px dashed var(--sb-green);
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .main-frame {
+            background: #fff;
+            padding: 20px;
+            border: 12px solid var(--wood-brown);
+            border-radius: 15px;
+            box-shadow: 10px 10px 0px var(--sb-blue);
+            max-width: 500px;
+            margin: 30px auto;
+        }
+
+        .main-frame img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+
+        footer {
+            padding: 40px;
+            color: white;
+            text-shadow: 2px 2px #000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="photography.html">Photography</a>
+            <a href="design.html">Design</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>I'M READY! 🍍</h1>
+        <div class="bubble-text">"Who lives in a portfolio under the sea?"</div>
+
+        <div class="main-frame"> <img src="chloes.jpg" alt="chloes" title="chloes" width="1278" height="1760" />
+
+        </div>
+<div class=" main-frame"> <img src="asbaka.png" alt="asbaka" title="asbaka" width="1320" height="891" />
+        <p style="font-size: 1.2rem; color: var(--sb-blue);">
+            Welcome to my nautical corner of the internet! <br>
+            Click the buttons above to see my work.
+        </p>
+    </div>
+    <footer>
+        Made with 🫧 in Bikini Bottom
+    </footer>
+
+</body>
+</html>
